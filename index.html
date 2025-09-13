@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجات</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- كل محتويات المشروع -->
+    <div class="cruat">
+        <div class="head">
+            <h2>products</h2>
+            <p>products management system</p>
+        </div>
+        <!-- كل المدخلات -->
+        <div class="input">
+            <input type="text" placeholder="اسم المنتج" id="title">
+            <div class="price">
+                <input onkeyup="getTotal()" type="number" id="price" placeholder="السعر">
+                <input onkeyup="getTotal()" type="number" id="tax" placeholder="الضرائب">
+                <input onkeyup="getTotal()" type="number" id="shipping" placeholder="الشحن">
+
+                <small id="total" class="total"></small>
+            </div>
+            <input type="number" placeholder=" عدد المنتجات اللتي تريد ان ترفعها في الزاكره" id="title2">
+            <input type="text" placeholder="نوع المنتج" id="prod">
+            <button id="submit">اضافه المنتج</button>
+        </div>
+        <div class="output">
+            <div class="searchblock">
+                <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="بحث عن منتج">
+                <div class="btnsearch">
+                    <button onclick="getSearchMood(this.id)" id="searchname">البحث عن طريق الاسم</button>
+                    <button onclick="getSearchMood(this.id)" id="searchgen">البحث عن طريق النوع</button>
+                </div>
+            </div>
+            <div id="deleteall">
+
+            </div>
+            <table>
+                <tr>
+                    <th>رقم</th>
+                    <th>اسم المنتج</th>
+                    <th>السعر</th>
+                    <th>الضرائب</th>
+                    <th>الشحن</th>
+                    <th>نوع المنتج</th>
+                    <th>تعديل</th>
+                    <th>حذف</th>
+                </tr>
+                <div id="deleteall"></div>
+                <tbody id="tbody">
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

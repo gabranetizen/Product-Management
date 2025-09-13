@@ -1,0 +1,107 @@
+/* كل الصفحه */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* كل الصفحه */
+body {
+    background: #444;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* التحكم في الاسم */
+.cruat {
+    width: 80%;
+    margin: auto;
+}
+
+/* التجكم  في الكتابه */
+.head {
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+/* التحكم في مستطيلات الادخال */
+input {
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    background: #333;
+    margin: 4px 0;
+    border-radius: 4px;
+    padding: 4px;
+    color: white;
+}
+
+/* جعل فوكس علي المستطيلات */
+input:focus {
+    background: #222;
+    transform: scale(1.1);
+}
+
+/* اسعار المنتجات */
+.price input {
+    width: 20%;
+}
+
+/* المجموع */
+.total {
+    background: #9e0101;
+    padding: 5px 2px;
+    border-radius: 4px;
+}
+
+/* الكلمه الفي التوتل */
+.total::before {
+    content: 'المجموع:';
+}
+
+/* الازرار */
+button {
+    width: 100%;
+    height: 30PX;
+    cursor: pointer;
+    border: none;
+    background: #026676;
+    color: white;
+    font-size: 20px;
+    border-radius: 20px;
+    transition: 0.5;
+}
+
+/* حركه للزر */
+button:hover {
+    background: #02798b;
+}
+
+/* ازرار البحث */
+.btnsearch button {
+    width: 40%;
+}
+
+.btnsearch {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* قائمه المنتجات */
+table {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+    direction: rtl;
+}
+
+th,
+td {
+    padding: 5px;
+
+}
+
+#deleteall {
+    margin: 20px 0;
+}
